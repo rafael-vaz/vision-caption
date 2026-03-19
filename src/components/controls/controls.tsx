@@ -122,7 +122,9 @@ const Controls = () => {
       setFileDescription(description);
     } catch (error) {
       console.error(error);
-      setFileDescription("Erro ao gerar descrição.");
+      setFileDescription(
+        error instanceof Error ? error.message : "Erro ao gerar descrição.",
+      );
     } finally {
       setIsGenerating(false);
     }
