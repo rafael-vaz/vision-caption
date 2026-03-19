@@ -1,0 +1,13 @@
+.separator {
+  border: none;
+  height: 0.0625rem;
+  background-color: var(--vc-c4);
+  width: 100%;
+  margin-block: 1.875rem;
+}
+
+@media (max-width: 31.25rem) {
+  .separator {
+    margin-block: 1.25rem;
+  }
+}

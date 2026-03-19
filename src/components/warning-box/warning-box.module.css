@@ -1,0 +1,10 @@
+.warningBox {
+  border-radius: 0.375rem;
+  border: 0.125rem dashed var(--vc-c4);
+  color: var(--vc-c2);
+  padding: 1rem;
+  text-align: center;
+  text-align-last: center;
+  font-size: 0.875rem;
+  width: 100%;
+}

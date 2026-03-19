@@ -1,0 +1,36 @@
+.imagePreview {
+  position: relative;
+  height: 10rem;
+  width: 100%;
+  max-width: 20rem;
+  border: 0.125rem dashed var(--vc-c4);
+  color: var(--vc-c4);
+  padding: 0.625rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 0.375rem;
+  margin-block: 1.25rem;
+  margin-inline: auto;
+  overflow: hidden;
+}
+
+.imagePreview img {
+  object-fit: contain;
+  position: absolute;
+  height: 100%;
+  width: 100%;
+}
+
+.imagePreview[data-active="true"] {
+  border: 0.125rem solid transparent;
+  background:
+    linear-gradient(var(--vc-c5), var(--vc-c5)) padding-box,
+    linear-gradient(90deg, var(--vc-g0)) border-box;
+}
+
+@media (max-width: 31.25rem) {
+  .imagePreview {
+    height: 7.5rem;
+  }
+}

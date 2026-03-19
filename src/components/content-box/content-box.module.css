@@ -1,0 +1,18 @@
+.contentBox {
+  border-radius: 0.375rem;
+  max-height: 100dvh;
+  width: 100%;
+  max-width: 43.75rem;
+  background-color: var(--vc-c5);
+  box-shadow: var(--shadow-lg);
+  padding: 2.5rem;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+@media (max-width: 31.25rem) {
+  .contentBox {
+    border-radius: 0;
+    padding: 1.875rem 1.25rem;
+  }
+}

@@ -1,0 +1,39 @@
+.copyBox {
+  position: relative;
+  background: var(--vc-c4);
+  color: var(--vc-c1);
+  padding: 1rem;
+  border-radius: 6px;
+  font-family: monospace;
+  min-height: 5rem;
+  max-height: 8.75rem;
+  overflow-y: auto;
+}
+
+.copyBoxContent {
+  font-family: var(--default-font);
+  font-size: 0.875rem;
+  line-height: 1.4;
+}
+
+.copyBoxBtn {
+  position: sticky;
+  float: right;
+  z-index: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 1.625rem;
+  width: 1.625rem;
+  top: 0;
+  right: 0;
+  background: var(--vc-c5);
+  color: var(--vc-c1);
+  border: none;
+  border-radius: 0.375rem;
+  cursor: pointer;
+}
+
+.copyBoxBtn:hover {
+  filter: brightness(1.5);
+}

@@ -1,0 +1,25 @@
+.controls {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+.controls .warning {
+  display: block;
+  font-size: 0.875rem;
+  color: var(--vc-c2);
+  margin-bottom: 0.625rem;
+}
+
+.controlsImage {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 0.625rem;
+}
+
+@media (max-width: 31.25rem) {
+  .controls {
+    gap: 1.25rem;
+  }
+}

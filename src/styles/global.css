@@ -1,0 +1,75 @@
+*,
+*::after,
+*::before {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-size: 1rem;
+  font-family: var(--content-font);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+  font-family: var(--default-font);
+}
+
+a {
+  color: var(--vc-c7);
+}
+
+*::-webkit-scrollbar {
+  height: 0.375rem;
+  width: 0.375rem;
+}
+*::-webkit-scrollbar-track {
+  background-color: #2b2b2b;
+  border-radius: 0.625rem;
+}
+*::-webkit-scrollbar-thumb {
+  background-color: #3d3d3d;
+  border-radius: 0.625rem;
+}
+
+/*? variables */
+:root {
+  /** colors */
+  --vc-c0: #fff;
+  --vc-c1: #a4adc5;
+  --vc-c2: #6f7891;
+  --vc-c3: #36415e;
+  --vc-c4: #1d1d1d;
+  --vc-c5: #0d0d0d;
+  --vc-c6: #4f44d5;
+  --vc-c7: #654cd4;
+  --vc-c8: #204dc4;
+  --vc-c9: #2bb6f2;
+  --vc-c10: #1ebcec;
+  --vc-c11: #dbeef5;
+  --vc-c12: #e5e1f5;
+  --vc-g0: var(--vc-c9), var(--vc-c7);
+
+  /** support colors*/
+  --success: #2ecc71;
+  --error: #e74c3c;
+  --alert: #e67e22;
+  --info: #3498db;
+
+  /** fonts */
+  --default-font: "Onest", sans-serif;
+
+  /** shadow */
+  --shadow-lg:
+    0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+
+  /** wrapper */
+  --wrapper: 56.25rem;
+
+  /** breakpoints */
+  --bp-xlg: 87.5rem;
+  --bp-lg: 75rem;
+  --bp-md: 56.25rem;
+  --bp-sm: 31.25rem;
+  --bp-xsm: 21.875rem;
+}

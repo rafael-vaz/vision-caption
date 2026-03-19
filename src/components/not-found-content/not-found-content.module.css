@@ -1,0 +1,27 @@
+.notFoundContent {
+  display: grid;
+  grid-template-columns: 1fr;
+  place-items: center;
+  gap: 1.25rem;
+  font-family: var(--default-font);
+  color: var(--vc-c1);
+}
+
+.notFoundContent svg {
+  color: var(--vc-c7);
+}
+
+.notFoundContent h1 {
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+.notFoundContent p {
+  color: var(--vc-c2);
+}
+
+@media (max-width: 31.25rem) {
+  .notFoundContent h1 {
+    font-size: 1.5rem;
+  }
+}

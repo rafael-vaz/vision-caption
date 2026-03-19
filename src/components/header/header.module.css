@@ -1,0 +1,26 @@
+.header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.header img {
+  height: auto;
+  width: 11.25rem;
+}
+
+.header p {
+  font-size: 1rem;
+  color: var(--vc-c1);
+  text-align: center;
+  text-align-last: center;
+  max-width: 31.25rem;
+}
+
+@media (max-width: 31.25rem) {
+  .header img {
+    width: 7.5rem;
+  }
+}
