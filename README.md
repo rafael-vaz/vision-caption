@@ -35,7 +35,7 @@
 
 Project prototype:
 
-- [Vision Caption layout (Figma)](https://www.figma.com/)
+- [Vision Caption layout (Figma)](https://www.figma.com/design/2f17FcSR11yf8tqqqpwSCA/Vision-Caption?node-id=0-1&t=8p9YsZceO88UpCF8-1)
 
 ## ⚡ Features
 
