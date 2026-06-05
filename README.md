@@ -1,6 +1,41 @@
-# 🖼️ Vision Caption
+<h1 align="center">
+	<img src="./public/img/logo.svg" alt="Vision Caption" width="140" />
+</h1>
 
-Generate image captions and audio descriptions using AI, simply and quickly.
+<p align="center">
+	Generate image captions and audio descriptions with AI, in a fast and intuitive way.
+</p>
+
+<p align="center">
+	<a href="https://vision-caption-ai.vercel.app/">
+		<img src="https://img.shields.io/badge/Deploy-Vercel-black?style=for-the-badge&logo=vercel" alt="Deploy Vercel" />
+	</a>
+	<img src="https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=white" alt="React" />
+	<img src="https://img.shields.io/badge/Vite-8-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+	<img src="https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+	<img src="https://img.shields.io/badge/Gemini-Google%20GenAI-4285F4?style=for-the-badge&logo=google-gemini&logoColor=white" alt="Gemini" />
+</p>
+
+<p align="center">
+	<img src="./public/img/mock.png" alt="Vision Caption preview" width="100%" />
+</p>
+
+<p align="center">
+	<a href="#-layout--figma">Layout</a> •
+	<a href="#-features">Features</a> •
+	<a href="#getting-started">Getting Started</a> •
+	<a href="#-useful-scripts">Useful Scripts</a> •
+	<a href="#supported-images">Supported Images</a> •
+	<a href="#-how-to-use">How to Use</a> •
+	<a href="#-common-issues">Common Issues</a> •
+	<a href="#-preview">Preview</a>
+</p>
+
+## 🎨 Layout / Figma
+
+Project prototype:
+
+- [Vision Caption layout (Figma)](https://www.figma.com/)
 
 ## ⚡ Features
 
@@ -8,6 +43,8 @@ Generate image captions and audio descriptions using AI, simply and quickly.
 - Caption generation with Gemini (Google GenAI)
 - Easy copy to clipboard
 - Audio description (voice)
+
+<a id="getting-started"></a>
 
 ## 🛠️ Getting Started
 
@@ -37,6 +74,8 @@ npm run dev
 - `npm run build` — production build
 - `npm run preview` — preview production build
 - `npm run lint` — code linting
+
+<a id="supported-images"></a>
 
 ## 🖼️ Supported Images
 
